@@ -3506,18 +3506,18 @@ __metadata:
   linkType: hard
 
 "lucide-solid@npm:^1.16.0":
-  version: 1.16.0
-  resolution: "lucide-solid@npm:1.16.0"
+  version: 1.97.0
+  resolution: "lucide-solid@npm:1.97.0"
   peerDependencies:
     solid-js: ^1.4.7
-  checksum: 10c0/ef53550b22ca711ff304461d0926cfcddbffec6fac592bf223f12be14c4623782b9a3507a65178216442519f5fd5b0b22957e6b957c010b02f8c0a69d3af7d77
+  checksum: 10c0/d7294bcb8a1f7e91de0f130bbf8506c02e7d42057aee8574f5147ed00d6157fdc79c7e75da1014ff7bcb78345d3fa69337d92a4f225efe25b394249626a37651
   languageName: node
   linkType: hard
 
 "lucide-static@npm:^1.16.0":
-  version: 1.16.0
-  resolution: "lucide-static@npm:1.16.0"
-  checksum: 10c0/ac51da69406706ea7dbd8af3741875e29fb1ae9682d5ee9de610bdf256560ca87671f425d283f6b58cbd66143065006ca43ba84e8816753e80a2e069de88f867
+  version: 1.97.0
+  resolution: "lucide-static@npm:1.97.0"
+  checksum: 10c0/ee04ca0f8c9b2adf46dd7e0caf96525ff22ebf2e07d9f6eca4dcdc08ec8f34ffd6f28bcb8a8410697a46de393094cf7ddd68172c7f72b526240e106314dc11b6
   languageName: node
   linkType: hard
 
